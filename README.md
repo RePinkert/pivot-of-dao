@@ -151,18 +151,10 @@
   ✓ 切号 / 反代 / 账号轮询 代码:  0
   ✓ CI / 部署 / GHA 产物:        0
   ✓ 修复 / 注入 / 绕过 脚本:      0
+  ✓ 取经 / 部署 / 拉道藏 脚本:    0
   ✓ 典籍原文:                     完整保留（58+ 份）
   ✓ 写作风格样本:                  完整保留（88 份）
-  ⚠ 经/ 残留 6 个 .ps1/.cmd/.js 取经脚本（dao_canon.json + INDEX.md 留）
 ```
-
-> ⚠ **待清残留**（不阻塞本印, 印 02 处理）:
-> - `Windsurf万法归宗/005-文档_docs/经/_deploy_9932_dual.ps1`
-> - `Windsurf万法归宗/005-文档_docs/经/取经.ps1`
-> - `Windsurf万法归宗/005-文档_docs/经/fetch-canon.ps1`
-> - `Windsurf万法归宗/005-文档_docs/经/dao_acquire.js`
-> - `Windsurf万法归宗/005-文档_docs/经/一键取经.cmd`
-> - `Windsurf万法归宗/005-文档_docs/经/一念_采经.cmd`
 
 ---
 
